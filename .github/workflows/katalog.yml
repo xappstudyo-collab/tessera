@@ -1,0 +1,104 @@
+name: Katalog güncelle
+
+# Sunucusuz veri hattı:
+#   GitHub Actions (cron) → scraper → data/products.json → jsDelivr CDN → uygulama
+# Kendi sunucun yok, maliyet yok. Market HTML'i değişirse SADECE scraper
+# düzeltilir; kullanıcıların uygulamayı güncellemesi gerekmez.
+
+on:
+  schedule:
+    - cron: '0 */6 * * *'        # 6 saatte bir
+  workflow_dispatch:              # elle tetikleme
+  push:
+    paths:
+      - 'tools/scrape/**'
+      - 'tools/fetch/**'
+      - 'lib/data/category_classifier.dart'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: katalog
+  cancel-in-progress: true
+
+jobs:
+  topla:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+
+      # A101 ve CarrefourSA Cloudflare arkasında; sayfayı ancak gerçek bir
+      # tarayıcı açabiliyor. Diğer üç market düz HTTP ile geliyor.
+      - uses: browser-actions/setup-chrome@v1
+        id: chrome
+        with:
+          chrome-version: stable
+
+      - name: Bağımlılıklar
+        run: flutter pub get
+
+      - name: Katalogları topla
+        env:
+          CHROME_PATH: ${{ steps.chrome.outputs.chrome-path }}
+        run: dart run tools/scrape/main.dart --out data/products.json
+
+      - name: Doğrula
+        run: |
+          test -s data/products.json || { echo "::error::JSON boş"; exit 1; }
+          COUNT=$(grep -m1 -oE "\"count\": [0-9]+" data/products.json | grep -oE "[0-9]+")
+          echo "Toplanan ürün: $COUNT"
+
+          # Regresyon kalkanı: toplam çökerse yayınlama.
+          if [ "$COUNT" -lt 800 ]; then
+            echo "::error::Beklenenin altında ürün ($COUNT) — bir parser bozulmuş olabilir"
+            exit 1
+          fi
+
+          # Asıl risk tek bir parser'ın SESSİZCE bozulması: toplam hâlâ yüksek
+          # görünürken o market sıfırlanır. Her kaynağı ayrı ayrı doğrula.
+          FAIL=0
+          for M in bim sok migros; do
+            N=$(grep -c "\"market\": \"$M\"" data/products.json || true)
+            echo "  $M: $N"
+            if [ "$N" -lt 100 ]; then
+              echo "::error::$M yalnızca $N ürün verdi — parser bozulmuş olabilir"
+              FAIL=1
+            fi
+          done
+
+          # A101 ve CarrefourSA "elden geldiğince": Cloudflare, veri merkezi
+          # IP'lerine ev bağlantılarından çok daha sert davranıyor. Runner'da
+          # takılırlarsa yayını DURDURMAZLAR — diğer üç market yayına devam
+          # eder, katalog eksik ama sağlam kalır. Uyarı olarak görünür.
+          for M in a101 carrefoursa; do
+            N=$(grep -c "\"market\": \"$M\"" data/products.json || true)
+            echo "  $M: $N"
+            if [ "$N" -lt 50 ]; then
+              echo "::warning::$M yalnızca $N ürün verdi (Cloudflare engeli olabilir)"
+            fi
+          done
+
+          # Görseli olmayan ürün oranı: xsrc tipi sessiz hatanın erken uyarısı.
+          NOIMG=$(( COUNT - $(grep -c '"imageUrl"' data/products.json || true) ))
+          echo "  görselsiz: $NOIMG / $COUNT"
+          if [ "$NOIMG" -gt $(( COUNT / 10 )) ]; then
+            echo "::error::Ürünlerin %10'undan fazlası görselsiz ($NOIMG)"
+            FAIL=1
+          fi
+
+          exit $FAIL
+
+      - name: Yayınla
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/products.json
+          git diff --staged --quiet && { echo "Değişiklik yok"; exit 0; }
+          git commit -m "chore(katalog): otomatik güncelleme $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push

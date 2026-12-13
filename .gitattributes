@@ -1,0 +1,21 @@
+# Satır sonları depoda hep LF tutulur, çalışma kopyasında işletim sisteminin
+# alıştığı hâle çevrilir. Bu olmadan Windows'ta commit edilen bir dosya
+# Linux'taki CI'da "tamamı değişmiş" görünebiliyor.
+* text=auto
+
+# Metin sanılmamaları gerekenler.
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.ico  binary
+*.ttf  binary
+*.otf  binary
+*.keystore binary
+*.jks  binary
+
+# PowerShell betiği Windows'ta çalışıyor, CRLF kalsın.
+*.ps1 text eol=crlf
+
+# Katalog üretilmiş veri: diff'i okunmaz, incelemede daraltılsın.
+data/products.json        linguist-generated=true
+assets/data/products.json linguist-generated=true
