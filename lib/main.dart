@@ -12,10 +12,12 @@ class IndirimliUrunlerApp extends StatelessWidget {
   const IndirimliUrunlerApp({super.key});
 
   /// CI'nın yayınladığı katalog adresi.
-  /// Repo GitHub'a bağlandıktan sonra burayı doldur:
-  ///   `https://cdn.jsdelivr.net/gh/xappstudyo-collab/tessera@main/data/products.json`
-  /// `null` kaldığı sürece uygulama gömülü veriyle çalışır.
-  static const String? catalogUrl = null;
+  ///
+  /// Buraya erişilemezse uygulama sessizce gömülü veriye düşer: ilk açılış ve
+  /// internetsiz kullanım bu sayede çalışıyor. Ağa hiç çıkmaması istenirse
+  /// aşağıdaki `remoteUrl` parametresine `null` geçmek yeterli.
+  static const String catalogUrl =
+      'https://cdn.jsdelivr.net/gh/xappstudyo-collab/tessera@main/data/products.json';
 
   @override
   Widget build(BuildContext context) {

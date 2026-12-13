@@ -102,3 +102,17 @@ jobs:
           git diff --staged --quiet && { echo "Değişiklik yok"; exit 0; }
           git commit -m "chore(katalog): otomatik güncelleme $(date -u +%Y-%m-%dT%H:%MZ)"
           git push
+
+          # jsDelivr dal adreslerini 12 saat onbellekliyor (s-maxage=43200).
+          # Tarama 6 saatte bir calistigi icin temizlemezsek yeni katalog
+          # kullaniciya saatlerce gec ulasir -- cron'un yarisi bosa gider.
+          # Buraya yalnizca gercekten commit atildiginda gelinir; degisiklik
+          # yoksa adim yukarida `exit 0` ile cikiyor.
+          echo "CDN onbellegi temizleniyor..."
+          if curl -sS -m 30 -o purge.json \
+               "https://purge.jsdelivr.net/gh/${GITHUB_REPOSITORY}@main/data/products.json"; then
+            head -c 300 purge.json; echo
+            rm -f purge.json
+          else
+            echo "::warning::Onbellek temizlenemedi; katalog yayinda ama CDN 12 saate kadar eski kalabilir"
+          fi

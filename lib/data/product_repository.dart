@@ -34,7 +34,7 @@ class ProductRepository {
     if (url != null) {
       try {
         final res = await _client
-            .get(Uri.parse(url))
+            .get(_resolve(url, forceRefresh: forceRefresh))
             .timeout(const Duration(seconds: 12));
         if (res.statusCode == 200) {
           final snap = _parse(utf8.decode(res.bodyBytes), fromCache: false);
@@ -52,6 +52,35 @@ class ProductRepository {
     _cache = snap;
     return snap;
   }
+
+  /// Web'de adrese bir sürüm parametresi ekler; mobilde adresi olduğu gibi verir.
+  ///
+  /// Neden gerekli: CDN yanıtı `max-age=604800` ile geliyor, yani TARAYICI
+  /// dosyayı yedi gün saklıyor. Katalog altı saatte bir yenilendiği için web
+  /// sürümü aksi hâlde günlerce eski veri gösterirdi. CDN kenarındaki on iki
+  /// saatlik önbelleği ise iş akışı her yayından sonra temizliyor; burada
+  /// çözülen yalnızca tarayıcı tarafı.
+  ///
+  /// Neden yalnızca web: Dart'ın `HttpClient`'ı yanıt önbelleklemiyor, o başlık
+  /// mobilde zaten işlemiyor. Parametreyi orada da eklemek sadece adresi
+  /// kirletirdi.
+  ///
+  /// Damga otuz dakikalık kovalara yuvarlanıyor. Her istekte değişseydi tarayıcı
+  /// 846 KB'ı her açılışta yeniden indirirdi; altı saatte bir güncellenen bir
+  /// katalog için yarım saatlik gecikme fazlasıyla yeterli. Kullanıcı elle
+  /// yenilediğinde (`forceRefresh`) kova atlanıp o anın damgası kullanılıyor.
+  Uri _resolve(String url, {required bool forceRefresh}) {
+    final uri = Uri.parse(url);
+    if (!kIsWeb) return uri;
+
+    final ms = DateTime.now().millisecondsSinceEpoch;
+    final stamp = forceRefresh ? ms : ms ~/ _cacheBucket.inMilliseconds;
+    return uri.replace(
+      queryParameters: {...uri.queryParameters, 'v': '$stamp'},
+    );
+  }
+
+  static const _cacheBucket = Duration(minutes: 30);
 
   CatalogSnapshot _parse(String raw, {required bool fromCache}) {
     final json = jsonDecode(raw) as Map<String, dynamic>;
