@@ -27,6 +27,15 @@ class _HomePageState extends State<HomePage> {
 
   final _searchCtrl = TextEditingController();
   final Set<Market> _markets = {};
+
+  /// Katalogda gerçekten ürünü olan marketler; filtre düğmesi yalnızca bunlara
+  /// çıkar. Boş bir düğmeye basıp boş ızgara görmek kullanıcıya uygulamanın
+  /// bozuk olduğunu düşündürüyor — oysa o market o taramada hiç veri vermemiş
+  /// olabiliyor (A101 ve CarrefourSA, CI'nın veri merkezi IP'sinden böyle).
+  ///
+  /// `build` içinde bir kez doldurulur: tüm katalogu tarıyor ve `build` her
+  /// tuş vuruşunda yeniden çalışıyor.
+  Set<Market> _marketsInCatalog = const {};
   ProductCategory? _category;
   _CatFilter _catFilter = _CatFilter.nonFood;
   String _query = '';
@@ -56,8 +65,30 @@ class _HomePageState extends State<HomePage> {
     await _future;
   }
 
+  /// Katalogda en az bir ürünü olan marketler.
+  ///
+  /// TÜM katalogdan hesaplanır, ekrandaki filtre sonucundan değil: aksi hâlde
+  /// BİM seçili iken diğer marketlerin düğmesi kaybolur ve seçim bir daha
+  /// genişletilemezdi.
+  Set<Market> _marketsWithProducts(List<Product> all) {
+    final found = <Market>{};
+    for (final p in all) {
+      found.add(p.market);
+      if (found.length == Market.values.length) break;
+    }
+    return found;
+  }
+
+  /// Seçili marketlerin katalogda karşılığı olanları.
+  ///
+  /// Kesişim alınıyor çünkü seçili bir market sonraki taramada katalogdan
+  /// düşebilir: düğmesi gizlenir ama seçim kalır ve ızgara, kullanıcının
+  /// temizlemesi mümkün olmayan bir biçimde boşalırdı.
+  Set<Market> get _activeMarkets => _markets.intersection(_marketsInCatalog);
+
   List<Product> _filter(List<Product> all) {
     final q = _query.trim().toLowerCase();
+    final markets = _activeMarkets;
     return all.where((p) {
       // Süresi geçmiş katalog ürünü vitrine çıkmaz. Scraper geçmiş
       // katalogları da topluyor (fiyat geçmişi için değerli), ama kullanıcı
@@ -66,7 +97,7 @@ class _HomePageState extends State<HomePage> {
       if (_onlyFavorites && !(_favorites?.contains(p.id) ?? false)) {
         return false;
       }
-      if (_markets.isNotEmpty && !_markets.contains(p.market)) return false;
+      if (markets.isNotEmpty && !markets.contains(p.market)) return false;
       if (_category != null) {
         if (p.category != _category) return false;
       } else if (_catFilter == _CatFilter.nonFood && p.category.isFood) {
@@ -126,6 +157,7 @@ class _HomePageState extends State<HomePage> {
             return _ErrorView(error: snap.error!, onRetry: _refresh);
           }
           final data = snap.data!;
+          _marketsInCatalog = _marketsWithProducts(data.products);
           final items = _filter(data.products);
           // Bir kez hesaplanÄ±r: tÃ¼m katalogu tarÄ±yor ve build her tuÅ
           // vuruÅunda yeniden Ã§alÄ±ÅÄ±yor.
@@ -223,9 +255,10 @@ class _HomePageState extends State<HomePage> {
   Widget _buildFilters(BuildContext context, CatalogSnapshot data) {
     final theme = Theme.of(context);
     final counts = <ProductCategory, int>{};
+    final markets = _activeMarkets;
     for (final p in data.products) {
       if (!_showExpired && !p.isActive) continue;
-      if (_markets.isNotEmpty && !_markets.contains(p.market)) continue;
+      if (markets.isNotEmpty && !markets.contains(p.market)) continue;
       counts.update(p.category, (v) => v + 1, ifAbsent: () => 1);
     }
     final shown = _filter(data.products).length;
@@ -260,16 +293,17 @@ class _HomePageState extends State<HomePage> {
         _ChipRow(
           children: [
             for (final m in Market.values)
-              FilterChip(
-                label: Text(m.label),
-                selected: _markets.contains(m),
-                avatar: CircleAvatar(backgroundColor: m.color, radius: 6),
-                selectedColor: m.color.withValues(alpha: 0.18),
-                checkmarkColor: m.color,
-                onSelected: (sel) => setState(() {
-                  sel ? _markets.add(m) : _markets.remove(m);
-                }),
-              ),
+              if (_marketsInCatalog.contains(m))
+                FilterChip(
+                  label: Text(m.label),
+                  selected: _markets.contains(m),
+                  avatar: CircleAvatar(backgroundColor: m.color, radius: 6),
+                  selectedColor: m.color.withValues(alpha: 0.18),
+                  checkmarkColor: m.color,
+                  onSelected: (sel) => setState(() {
+                    sel ? _markets.add(m) : _markets.remove(m);
+                  }),
+                ),
           ],
         ),
 
