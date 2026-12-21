@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-21T07:15:56.658810Z",
-  "count": 1804,
+  "generatedAt": "2026-12-21T12:57:02.083280Z",
+  "count": 1800,
   "sources": {
     "BİM": "508 ürün",
     "ŞOK": "555 ürün",
-    "Migros": "741 ürün",
+    "Migros": "737 ürün",
     "A101": "0 ürün",
     "CarrefourSA": "0 ürün"
   },
@@ -1073,14 +1073,14 @@
       "validUntil": "2026-12-26T00:00:00.000"
     },
     {
-      "id": "bim-1732-74322",
+      "id": "bim-1732-74321",
       "market": "bim",
       "category": "ev_yasam",
       "name": "ELEGANT PRIME PAKET YAYLI YATAK",
       "brand": "Puffy",
-      "price": 8290.0,
-      "imageUrl": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1732_kucuk_543X467_2010_16-aralik-c-ars-amba_0016_vector-smart-object.jpg",
-      "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/elegant-prime-paket-yayli-yatak-7-12-3/aktuel.aspx",
+      "price": 5750.0,
+      "imageUrl": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1732_kucuk_543X467_9151_16-aralik-c-ars-amba_0017_vector-smart-object.jpg",
+      "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/elegant-prime-paket-yayli-yatak-7-12/aktuel.aspx",
       "validFrom": "2026-12-16T00:00:00.000",
       "validUntil": "2026-12-22T00:00:00.000"
     },
@@ -1097,14 +1097,14 @@
       "validUntil": "2026-12-22T00:00:00.000"
     },
     {
-      "id": "bim-1732-74321",
+      "id": "bim-1732-74322",
       "market": "bim",
       "category": "ev_yasam",
       "name": "ELEGANT PRIME PAKET YAYLI YATAK",
       "brand": "Puffy",
-      "price": 5750.0,
-      "imageUrl": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1732_kucuk_543X467_9151_16-aralik-c-ars-amba_0017_vector-smart-object.jpg",
-      "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/elegant-prime-paket-yayli-yatak-7-12/aktuel.aspx",
+      "price": 8290.0,
+      "imageUrl": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1732_kucuk_543X467_2010_16-aralik-c-ars-amba_0016_vector-smart-object.jpg",
+      "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/elegant-prime-paket-yayli-yatak-7-12-3/aktuel.aspx",
       "validFrom": "2026-12-16T00:00:00.000",
       "validUntil": "2026-12-22T00:00:00.000"
     },
@@ -1371,18 +1371,6 @@
       "validUntil": "2026-12-24T00:00:00.000"
     },
     {
-      "id": "bim-1732-74326",
-      "market": "bim",
-      "category": "ev_yasam",
-      "name": "RELAX 7/24 KLİMA PAKET YAYLI YATAK",
-      "brand": "Pufffy",
-      "price": 7450.0,
-      "imageUrl": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1732_kucuk_543X467_3834_16-aralik-c-ars-amba_0012_vector-smart-object.jpg",
-      "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/relax-7-24-klima-paket-yayli-yatak-7-12-5/aktuel.aspx",
-      "validFrom": "2026-12-16T00:00:00.000",
-      "validUntil": "2026-12-22T00:00:00.000"
-    },
-    {
       "id": "bim-1732-74327",
       "market": "bim",
       "category": "ev_yasam",
@@ -1391,6 +1379,18 @@
       "price": 4750.0,
       "imageUrl": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1732_kucuk_543X467_98_16-aralik-c-ars-amba_0011_vector-smart-object.jpg",
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/relax-7-24-klima-paket-yayli-yatak-7-12/aktuel.aspx",
+      "validFrom": "2026-12-16T00:00:00.000",
+      "validUntil": "2026-12-22T00:00:00.000"
+    },
+    {
+      "id": "bim-1732-74326",
+      "market": "bim",
+      "category": "ev_yasam",
+      "name": "RELAX 7/24 KLİMA PAKET YAYLI YATAK",
+      "brand": "Pufffy",
+      "price": 7450.0,
+      "imageUrl": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1732_kucuk_543X467_3834_16-aralik-c-ars-amba_0012_vector-smart-object.jpg",
+      "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/relax-7-24-klima-paket-yayli-yatak-7-12-5/aktuel.aspx",
       "validFrom": "2026-12-16T00:00:00.000",
       "validUntil": "2026-12-22T00:00:00.000"
     },
@@ -1813,18 +1813,6 @@
       "validUntil": "2026-12-21T00:00:00.000"
     },
     {
-      "id": "bim-1731-74244",
-      "market": "bim",
-      "category": "gida",
-      "name": "Ayran",
-      "brand": "Yörsan",
-      "price": 89.5,
-      "imageUrl": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1731_kucuk_543X467_655_15_aralik_sali_0072_vector-smart-object.jpg",
-      "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/ayran-7-12/aktuel.aspx",
-      "validFrom": "2026-12-15T00:00:00.000",
-      "validUntil": "2026-12-21T00:00:00.000"
-    },
-    {
       "id": "bim-1737-74580",
       "market": "bim",
       "category": "gida",
@@ -1835,6 +1823,18 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/ayran-14-12/aktuel.aspx",
       "validFrom": "2026-12-22T00:00:00.000",
       "validUntil": "2026-12-28T00:00:00.000"
+    },
+    {
+      "id": "bim-1731-74244",
+      "market": "bim",
+      "category": "gida",
+      "name": "Ayran",
+      "brand": "Yörsan",
+      "price": 89.5,
+      "imageUrl": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1731_kucuk_543X467_655_15_aralik_sali_0072_vector-smart-object.jpg",
+      "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/ayran-7-12/aktuel.aspx",
+      "validFrom": "2026-12-15T00:00:00.000",
+      "validUntil": "2026-12-21T00:00:00.000"
     },
     {
       "id": "bim-1742-74882",
@@ -2713,18 +2713,6 @@
       "validUntil": "2026-12-25T00:00:00.000"
     },
     {
-      "id": "bim-1731-74236",
-      "market": "bim",
-      "category": "gida",
-      "name": "Labne",
-      "brand": "Sek",
-      "price": 199.0,
-      "imageUrl": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1731_kucuk_543X467_6452_15_aralik_sali_0080_vector-smart-object.jpg",
-      "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/labne-7-12/aktuel.aspx",
-      "validFrom": "2026-12-15T00:00:00.000",
-      "validUntil": "2026-12-21T00:00:00.000"
-    },
-    {
       "id": "bim-1737-74592",
       "market": "bim",
       "category": "gida",
@@ -2735,6 +2723,18 @@
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/labne-14-12/aktuel.aspx",
       "validFrom": "2026-12-22T00:00:00.000",
       "validUntil": "2026-12-28T00:00:00.000"
+    },
+    {
+      "id": "bim-1731-74236",
+      "market": "bim",
+      "category": "gida",
+      "name": "Labne",
+      "brand": "Sek",
+      "price": 199.0,
+      "imageUrl": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1731_kucuk_543X467_6452_15_aralik_sali_0080_vector-smart-object.jpg",
+      "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/labne-7-12/aktuel.aspx",
+      "validFrom": "2026-12-15T00:00:00.000",
+      "validUntil": "2026-12-21T00:00:00.000"
     },
     {
       "id": "bim-1737-74581",
@@ -2893,18 +2893,6 @@
       "validUntil": "2026-12-21T00:00:00.000"
     },
     {
-      "id": "bim-1731-74304",
-      "market": "bim",
-      "category": "gida",
-      "name": "Mısır Cipsi",
-      "brand": "Patos",
-      "price": 55.0,
-      "imageUrl": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1731_kucuk_543X467_9149_15_aralik_sali_0012_vector-smart-object.jpg",
-      "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/misir-cipsi-7-12/aktuel.aspx",
-      "validFrom": "2026-12-15T00:00:00.000",
-      "validUntil": "2026-12-21T00:00:00.000"
-    },
-    {
       "id": "bim-1731-74307",
       "market": "bim",
       "category": "gida",
@@ -2912,6 +2900,18 @@
       "brand": "Patos Magnus",
       "price": 59.5,
       "imageUrl": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1731_kucuk_543X467_642_15_aralik_sali_0009_vector-smart-object.jpg",
+      "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/misir-cipsi-7-12/aktuel.aspx",
+      "validFrom": "2026-12-15T00:00:00.000",
+      "validUntil": "2026-12-21T00:00:00.000"
+    },
+    {
+      "id": "bim-1731-74304",
+      "market": "bim",
+      "category": "gida",
+      "name": "Mısır Cipsi",
+      "brand": "Patos",
+      "price": 55.0,
+      "imageUrl": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1731_kucuk_543X467_9149_15_aralik_sali_0012_vector-smart-object.jpg",
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/misir-cipsi-7-12/aktuel.aspx",
       "validFrom": "2026-12-15T00:00:00.000",
       "validUntil": "2026-12-21T00:00:00.000"
@@ -5307,18 +5307,6 @@
       "validUntil": "2026-12-24T00:00:00.000"
     },
     {
-      "id": "bim-1733-74349",
-      "market": "bim",
-      "category": "mutfak",
-      "name": "SAKLAMA KABI SETİ",
-      "brand": "HOBBY LİFE",
-      "price": 199.0,
-      "imageUrl": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1733_kucuk_543X467_2322_18_aralik_cuma_0062_vector-smart-object.jpg",
-      "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/saklama-kabi-seti-11-12/aktuel.aspx",
-      "validFrom": "2026-12-18T00:00:00.000",
-      "validUntil": "2026-12-24T00:00:00.000"
-    },
-    {
       "id": "bim-1733-74348",
       "market": "bim",
       "category": "mutfak",
@@ -5326,6 +5314,18 @@
       "brand": "HOBBY LİFE",
       "price": 139.0,
       "imageUrl": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1733_kucuk_543X467_9983_18_aralik_cuma_0063_vector-smart-object.jpg",
+      "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/saklama-kabi-seti-11-12/aktuel.aspx",
+      "validFrom": "2026-12-18T00:00:00.000",
+      "validUntil": "2026-12-24T00:00:00.000"
+    },
+    {
+      "id": "bim-1733-74349",
+      "market": "bim",
+      "category": "mutfak",
+      "name": "SAKLAMA KABI SETİ",
+      "brand": "HOBBY LİFE",
+      "price": 199.0,
+      "imageUrl": "https://cdn1.bim.com.tr/uploads/aktuel-urunler/1733_kucuk_543X467_2322_18_aralik_cuma_0062_vector-smart-object.jpg",
       "sourceUrl": "https://www.bim.com.tr/aktuel-urunler/saklama-kabi-seti-11-12/aktuel.aspx",
       "validFrom": "2026-12-18T00:00:00.000",
       "validUntil": "2026-12-24T00:00:00.000"
@@ -6405,6 +6405,26 @@
       "sourceUrl": "https://www.migros.com.tr/aptamil-pronutra-4-devam-sutu-800-350-g-p-4d000d"
     },
     {
+      "id": "migros-05040943",
+      "market": "migros",
+      "category": "bebek_cocuk",
+      "name": "Aptamil Pronutra 4 Devam Sütü 800 G",
+      "brand": "Aptamil",
+      "price": 1399.95,
+      "imageUrl": "https://images.migrosone.com/sanalmarket/product/05040943/05040943_1-b047fb.jpg",
+      "sourceUrl": "https://www.migros.com.tr/aptamil-pronutra-4-devam-sutu-800-g-p-4ceb2f"
+    },
+    {
+      "id": "migros-05040934",
+      "market": "migros",
+      "category": "bebek_cocuk",
+      "name": "Aptamil Pronutra 5 Devam Sütü 350 G",
+      "brand": "Aptamil",
+      "price": 699.95,
+      "imageUrl": "https://images.migrosone.com/sanalmarket/product/05040934/05040934_1-b1d57f.jpg",
+      "sourceUrl": "https://www.migros.com.tr/aptamil-pronutra-5-devam-sutu-350-g-p-4ceb26"
+    },
+    {
       "id": "migros-05040944",
       "market": "migros",
       "category": "bebek_cocuk",
@@ -6566,7 +6586,7 @@
       "name": "Dalin Klasik Bebek Şampuanı 400 Ml",
       "brand": "Dalin",
       "price": 149.95,
-      "imageUrl": "https://images.migrosone.com/sanalmarket/product/31600338/31600338_1-42dbf3.jpg",
+      "imageUrl": "https://images.migrosone.com/sanalmarket/product/31600338/31600338_1-50f2ef.png",
       "sourceUrl": "https://www.migros.com.tr/dalin-klasik-bebek-sampuani-400-ml-p-1e22ed2"
     },
     {
@@ -6645,16 +6665,6 @@
       "sourceUrl": "https://www.migros.com.tr/fisher-price-yasa-gore-gelisim-egitici-tablet-turkce-p-225dcbb"
     },
     {
-      "id": "migros-36030079",
-      "market": "migros",
-      "category": "bebek_cocuk",
-      "name": "Gepettoys Pilli Projektörlü El Feneri",
-      "brand": "Gepettoys",
-      "price": 119.95,
-      "imageUrl": "https://images.migrosone.com/sanalmarket/product/36030079/36030079-ba48b0.jpg",
-      "sourceUrl": "https://www.migros.com.tr/gepettoys-pilli-projektorlu-el-feneri-p-225c67f"
-    },
-    {
       "id": "migros-05041030",
       "market": "migros",
       "category": "bebek_cocuk",
@@ -6673,6 +6683,17 @@
       "price": 169.95,
       "imageUrl": "https://images.migrosone.com/sanalmarket/product/5041029/5041029-c77e0f.jpg",
       "sourceUrl": "https://www.migros.com.tr/gerber-organik-pirincli-bugdayli-kraker-35-g-p-4ceb85"
+    },
+    {
+      "id": "migros-36258373",
+      "market": "migros",
+      "category": "bebek_cocuk",
+      "name": "Hello Kitty Mini Figür CDU24-HKT0332-HKT0348",
+      "brand": "Giochi Preziosi",
+      "price": 199.95,
+      "oldPrice": 447.95,
+      "imageUrl": "https://images.migrosone.com/sanalmarket/product/36258373/36258373_1-f79619.jpg",
+      "sourceUrl": "https://www.migros.com.tr/hello-kitty-mini-figur-cdu24-hkt0332-hkt0348-p-2294245"
     },
     {
       "id": "migros-05046350",
@@ -6715,6 +6736,16 @@
       "price": 699.95,
       "imageUrl": "https://images.migrosone.com/sanalmarket/product/05046612/05046612-52f15d.jpg",
       "sourceUrl": "https://www.migros.com.tr/hipp-3-organik-combiotic-devam-sutu-350-g-p-4d0154"
+    },
+    {
+      "id": "migros-05046332",
+      "market": "migros",
+      "category": "bebek_cocuk",
+      "name": "Hipp Organik Combiotic 2 Avantaj Paketi 600 G + 350 G",
+      "brand": "Hipp",
+      "price": 1499.95,
+      "imageUrl": "https://images.migrosone.com/sanalmarket/product/05046332/05046332_1-95bcec.jpg",
+      "sourceUrl": "https://www.migros.com.tr/hipp-organik-combiotic-2-avantaj-paketi-600-g-350-g-p-4d003c"
     },
     {
       "id": "migros-05046643",
@@ -6831,6 +6862,17 @@
       "oldPrice": 119.95,
       "imageUrl": "https://images.migrosone.com/sanalmarket/product/05040605/05040605-8ffea1.jpg",
       "sourceUrl": "https://www.migros.com.tr/humm-organic-tam-tahilli-balli-kahvaltilik-gevrek-80-gr-p-4ce9dd"
+    },
+    {
+      "id": "migros-05060014",
+      "market": "migros",
+      "category": "bebek_cocuk",
+      "name": "Humm Organic Zencefilli Tarçınlı Vegan Kurabiye 55 G",
+      "brand": "Humm",
+      "price": 84.95,
+      "oldPrice": 129.95,
+      "imageUrl": "https://images.migrosone.com/sanalmarket/product/05060014/05060014-179f59.jpg",
+      "sourceUrl": "https://www.migros.com.tr/humm-organic-zencefilli-tarcinli-vegan-kurabiye-55-g-p-4d35ae"
     },
     {
       "id": "migros-05060213",
@@ -6983,17 +7025,6 @@
       "sourceUrl": "https://www.migros.com.tr/lego-creator-retro-oyun-konsolu-268-parca-p-225d2e5"
     },
     {
-      "id": "migros-36033451",
-      "market": "migros",
-      "category": "bebek_cocuk",
-      "name": "Lego Dc Batman ve Superman Batmobile 220 Parça",
-      "brand": "Lego",
-      "price": 1349.96,
-      "oldPrice": 1799.95,
-      "imageUrl": "https://images.migrosone.com/sanalmarket/product/36033451/36033451_1-ca4ed3.jpg",
-      "sourceUrl": "https://www.migros.com.tr/lego-dc-batman-ve-superman-batmobile-220-parca-p-225d3ab"
-    },
-    {
       "id": "migros-36995801",
       "market": "migros",
       "category": "bebek_cocuk",
@@ -7005,17 +7036,6 @@
       "sourceUrl": "https://www.migros.com.tr/lego-disney-11211-loki-iron-man-takimina-karsi-p-23482d9"
     },
     {
-      "id": "migros-36033407",
-      "market": "migros",
-      "category": "bebek_cocuk",
-      "name": "Lego Duplo Disney Mickey Farenin Kulüp Evi 27 Parça",
-      "brand": "Lego",
-      "price": 824.96,
-      "oldPrice": 1099.95,
-      "imageUrl": "https://images.migrosone.com/sanalmarket/product/36033407/36033407_1-3e17bc.jpg",
-      "sourceUrl": "https://www.migros.com.tr/lego-duplo-disney-mickey-farenin-kulup-evi-27-parca-p-225d37f"
-    },
-    {
       "id": "migros-36033203",
       "market": "migros",
       "category": "bebek_cocuk",
@@ -7025,17 +7045,6 @@
       "oldPrice": 1459.95,
       "imageUrl": "https://images.migrosone.com/sanalmarket/product/36033203/36033203_1-e4ac3b.jpg",
       "sourceUrl": "https://www.migros.com.tr/lego-duplo-kasabasi-3in1-insaat-araclari-22-parca-p-225d2b3"
-    },
-    {
-      "id": "migros-36030663",
-      "market": "migros",
-      "category": "bebek_cocuk",
-      "name": "Lego Duplo Kasabası Bahçe ve Çiçekler 45 Parça",
-      "brand": "Lego",
-      "price": 869.96,
-      "oldPrice": 1159.95,
-      "imageUrl": "https://images.migrosone.com/sanalmarket/product/36030663/36030663_1-8e4a82.jpg",
-      "sourceUrl": "https://www.migros.com.tr/lego-duplo-kasabasi-bahce-ve-cicekler-45-parca-p-225c8c7"
     },
     {
       "id": "migros-36030526",
@@ -7091,6 +7100,17 @@
       "oldPrice": 869.95,
       "imageUrl": "https://images.migrosone.com/sanalmarket/product/36033364/36033364_1-43612e.jpg",
       "sourceUrl": "https://www.migros.com.tr/lego-friends-film-gecesi-154-parca-p-225d354"
+    },
+    {
+      "id": "migros-36033241",
+      "market": "migros",
+      "category": "bebek_cocuk",
+      "name": "Lego Marvel Örümcek Adam Vs Doktor Oktopus 315 Parça",
+      "brand": "Lego",
+      "price": 1349.96,
+      "oldPrice": 1799.95,
+      "imageUrl": "https://images.migrosone.com/sanalmarket/product/36033241/36033241_1-6bb456.jpg",
+      "sourceUrl": "https://www.migros.com.tr/lego-marvel-orumcek-adam-vs-doktor-oktopus-315-parca-p-225d2d9"
     },
     {
       "id": "migros-36030456",
@@ -7168,6 +7188,27 @@
       "oldPrice": 647.95,
       "imageUrl": "https://images.migrosone.com/sanalmarket/product/36995967/36995967_1-28dc35.jpg",
       "sourceUrl": "https://www.migros.com.tr/marvel-doomsday-basic-figur-p-234837f"
+    },
+    {
+      "id": "migros-36995866",
+      "market": "migros",
+      "category": "bebek_cocuk",
+      "name": "Mattel Toy Story Mikro Figürler",
+      "brand": "Mattel",
+      "price": 109.95,
+      "imageUrl": "https://images.migrosone.com/sanalmarket/product/36995866/36995866_1-9e858c.jpg",
+      "sourceUrl": "https://www.migros.com.tr/mattel-toy-story-mikro-figurler-p-234831a"
+    },
+    {
+      "id": "migros-36254728",
+      "market": "migros",
+      "category": "bebek_cocuk",
+      "name": "Mattel Uno All Wıld Joker Kart Oyunu",
+      "brand": "Mattel",
+      "price": 223.99,
+      "oldPrice": 319.99,
+      "imageUrl": "https://images.migrosone.com/sanalmarket/product/36254728/36254728-926589.jpg",
+      "sourceUrl": "https://www.migros.com.tr/mattel-uno-all-wild-joker-kart-oyunu-p-2293408"
     },
     {
       "id": "migros-36258319",
@@ -7285,17 +7326,6 @@
       "sourceUrl": "https://www.migros.com.tr/paw-patrol-mini-pelus-surpriz-cdu28-m14115-p-2292c09"
     },
     {
-      "id": "migros-36035666",
-      "market": "migros",
-      "category": "bebek_cocuk",
-      "name": "Play-doh Bonbon Parti Paketi 141 G",
-      "brand": "Play-Doh",
-      "price": 160.97,
-      "oldPrice": 229.95,
-      "imageUrl": "https://images.migrosone.com/sanalmarket/product/36035666/play-doh-bonbon-parti-paketi-b92200.jpg",
-      "sourceUrl": "https://www.migros.com.tr/play-doh-bonbon-parti-paketi-141-g-p-225dc52"
-    },
-    {
       "id": "migros-36036305",
       "market": "migros",
       "category": "bebek_cocuk",
@@ -7305,16 +7335,6 @@
       "oldPrice": 124.95,
       "imageUrl": "https://images.migrosone.com/sanalmarket/product/36036305/36036305-c2ba1a.jpg",
       "sourceUrl": "https://www.migros.com.tr/playdoh-4lu-hamur-4-x-112-g-p-225ded1"
-    },
-    {
-      "id": "migros-31100860",
-      "market": "migros",
-      "category": "bebek_cocuk",
-      "name": "Prima Aktif Bebek Süper Paket 7 Beden 30'lu",
-      "brand": "Prima",
-      "price": 899.95,
-      "imageUrl": "https://images.migrosone.com/sanalmarket/product/31100860/31100860_1-3f7b23.jpg",
-      "sourceUrl": "https://www.migros.com.tr/prima-aktif-bebek-super-paket-7-beden-30lu-p-1da8fbc"
     },
     {
       "id": "migros-31100854",
@@ -7448,14 +7468,24 @@
       "sourceUrl": "https://www.migros.com.tr/sma-optipro-probiyotik-1-devam-sutu-800-g-p-4cea9b"
     },
     {
-      "id": "migros-05040796",
+      "id": "migros-05040813",
       "market": "migros",
       "category": "bebek_cocuk",
-      "name": "Sma Optipro Probiyotik 2 Devam Sütü 800 G",
+      "name": "Sma Optipro Probiyotik 3 Devam Sütü 400 G",
+      "brand": "Sma",
+      "price": 729.95,
+      "imageUrl": "https://images.migrosone.com/sanalmarket/product/05040813/05040813-fac10e.jpg",
+      "sourceUrl": "https://www.migros.com.tr/sma-optipro-probiyotik-3-devam-sutu-400-g-p-4ceaad"
+    },
+    {
+      "id": "migros-05040797",
+      "market": "migros",
+      "category": "bebek_cocuk",
+      "name": "Sma Optipro Probiyotik 3 Devam Sütü 800 G",
       "brand": "Sma",
       "price": 1549.95,
-      "imageUrl": "https://images.migrosone.com/sanalmarket/product/05040796/05040796-380a2f.jpg",
-      "sourceUrl": "https://www.migros.com.tr/sma-optipro-probiyotik-2-devam-sutu-800-g-p-4cea9c"
+      "imageUrl": "https://images.migrosone.com/sanalmarket/product/05040797/05040797-8f0dab.jpg",
+      "sourceUrl": "https://www.migros.com.tr/sma-optipro-probiyotik-3-devam-sutu-800-g-p-4cea9d"
     },
     {
       "id": "migros-36258232",
@@ -7528,16 +7558,6 @@
       "price": 39.95,
       "imageUrl": "https://images.migrosone.com/sanalmarket/product/36320103/36320103_1-f8083e.jpg",
       "sourceUrl": "https://www.migros.com.tr/winterra-tombala-p-22a3367"
-    },
-    {
-      "id": "migros-31605046",
-      "market": "migros",
-      "category": "bebek_cocuk",
-      "name": "Şubu Baby Alıştırma Bardağı Mavi 200Ml 2'li",
-      "brand": "Şubu",
-      "price": 46.0,
-      "imageUrl": "https://images.migrosone.com/sanalmarket/product/31605046/31605046_1-659404.jpg",
-      "sourceUrl": "https://www.migros.com.tr/subu-baby-alistirma-bardagi-mavi-200ml-2li-p-1e24136"
     },
     {
       "id": "migros-28903740",
@@ -7761,6 +7781,16 @@
       "sourceUrl": "https://www.migros.com.tr/koko-1900-bk-jet-plastik-cakmak-p-1e9e1f5"
     },
     {
+      "id": "migros-36315669",
+      "market": "migros",
+      "category": "ev_yasam",
+      "name": "Koopman Asılı Cüce Figürlü Süs",
+      "brand": "Koopman",
+      "price": 149.95,
+      "imageUrl": "https://images.migrosone.com/sanalmarket/product/36315669/36315669_1-8346d7.jpg",
+      "sourceUrl": "https://www.migros.com.tr/koopman-asili-cuce-figurlu-sus-p-22a2215"
+    },
+    {
       "id": "migros-36210240",
       "market": "migros",
       "category": "ev_yasam",
@@ -7871,16 +7901,6 @@
       "sourceUrl": "https://www.migros.com.tr/objevi-tiny-yapay-cactus-10-cm-p-28153df"
     },
     {
-      "id": "migros-42030038",
-      "market": "migros",
-      "category": "ev_yasam",
-      "name": "Objevi Vinter Vibes Yapay Bitki Arajman 17 Cm",
-      "brand": "Objevi",
-      "price": 229.95,
-      "imageUrl": "https://images.migrosone.com/sanalmarket/product/42030038/42030038_1-0e19fb.jpg",
-      "sourceUrl": "https://www.migros.com.tr/objevi-vinter-vibes-yapay-bitki-arajman-17-cm-p-28153d6"
-    },
-    {
       "id": "migros-42030050",
       "market": "migros",
       "category": "ev_yasam",
@@ -7889,6 +7909,16 @@
       "price": 159.95,
       "imageUrl": "https://images.migrosone.com/sanalmarket/product/42030050/42030050_1-de9d95.jpg",
       "sourceUrl": "https://www.migros.com.tr/objevi-yapay-kaktus-1714-cm-p-28153e2"
+    },
+    {
+      "id": "migros-42030721",
+      "market": "migros",
+      "category": "ev_yasam",
+      "name": "Objevi Yapay Kaktüs 33 Cm",
+      "brand": "Objevi",
+      "price": 499.95,
+      "imageUrl": "https://images.migrosone.com/sanalmarket/product/42030721/42030721_1-55f752.jpg",
+      "sourceUrl": "https://www.migros.com.tr/objevi-yapay-kaktus-33-cm-p-2815681"
     },
     {
       "id": "migros-31100439",
@@ -7909,16 +7939,6 @@
       "price": 349.95,
       "imageUrl": "https://images.migrosone.com/sanalmarket/product/50160173/50160173_1-776f53.jpg",
       "sourceUrl": "https://www.migros.com.tr/samteks-home-yilbasi-masa-ortusu-140-x-180-cm-p-2fd622d"
-    },
-    {
-      "id": "migros-31040042",
-      "market": "migros",
-      "category": "ev_yasam",
-      "name": "Selpak El Yüz Havlusu 100'lü",
-      "brand": "Selpak",
-      "price": 109.95,
-      "imageUrl": "https://images.migrosone.com/sanalmarket/product/31040042/31040042_1-940c63.jpg",
-      "sourceUrl": "https://www.migros.com.tr/selpak-el-yuz-havlusu-100lu-p-1d9a22a"
     },
     {
       "id": "migros-31020494",
@@ -8184,16 +8204,6 @@
       "sourceUrl": "https://www.migros.com.tr/snow-glow-prime-yilbasi-cam-agaci-90-cm-97-dal-p-229e5cb"
     },
     {
-      "id": "migros-31040022",
-      "market": "migros",
-      "category": "ev_yasam",
-      "name": "Sofia El ve Yüz Havlusu 100'lü",
-      "brand": "Sofia",
-      "price": 101.95,
-      "imageUrl": "https://images.migrosone.com/sanalmarket/product/31040022/31040022_1-b41f6a.jpg",
-      "sourceUrl": "https://www.migros.com.tr/sofia-el-ve-yuz-havlusu-100lu-p-1d9a216"
-    },
-    {
       "id": "migros-31162830",
       "market": "migros",
       "category": "ev_yasam",
@@ -8435,16 +8445,6 @@
       "sourceUrl": "https://www.migros.com.tr/ithink-yilbasi-beyaz-led-isik-zincir-50-led-ls-930-p-254c278"
     },
     {
-      "id": "migros-30733252",
-      "market": "migros",
-      "category": "gida",
-      "name": "Asperox Sarı Güç Sprey 1 L",
-      "brand": "Asperox",
-      "price": 99.95,
-      "imageUrl": "https://images.migrosone.com/sanalmarket/product/30733252/30733252_1-1213ac.jpg",
-      "sourceUrl": "https://www.migros.com.tr/asperox-sari-guc-sprey-1-l-p-1d4f3c4"
-    },
-    {
       "id": "migros-28903582",
       "market": "migros",
       "category": "gida",
@@ -8485,16 +8485,6 @@
       "sourceUrl": "https://www.migros.com.tr/ernet-camasir-sodasi-500-g-p-1cbbf5e"
     },
     {
-      "id": "migros-34484127",
-      "market": "migros",
-      "category": "gida",
-      "name": "Excellence Creme Saç Boyası - 5.15  Efsanevi Türk Kahvesi 192 Ml",
-      "brand": "L'Oréal Paris",
-      "price": 499.95,
-      "imageUrl": "https://images.migrosone.com/sanalmarket/product/34484127/34484127_1-a8ea63.jpg",
-      "sourceUrl": "https://www.migros.com.tr/excellence-creme-sac-boyasi-515-efsanevi-turk-kahvesi-192-ml-p-20e2f9f"
-    },
-    {
       "id": "migros-35306078",
       "market": "migros",
       "category": "gida",
@@ -8503,6 +8493,28 @@
       "price": 313.95,
       "imageUrl": "https://images.migrosone.com/sanalmarket/product/35306078/35306078-56dde2.jpg",
       "sourceUrl": "https://www.migros.com.tr/nivea-nemlendirici-el-yuz-ve-vucut-kremi-creme-250-ml-p-21aba5e"
+    },
+    {
+      "id": "migros-35409222",
+      "market": "migros",
+      "category": "gida",
+      "name": "Neutrogena Hızlı Emilen Bakım Kremi 300 Ml",
+      "brand": "Neutrogena",
+      "price": 149.95,
+      "oldPrice": 199.95,
+      "imageUrl": "https://images.migrosone.com/sanalmarket/product/35409222/35409222_1-5266ef.jpg",
+      "sourceUrl": "https://www.migros.com.tr/neutrogena-hizli-emilen-bakim-kremi-300-ml-p-21c4d46"
+    },
+    {
+      "id": "migros-35300040",
+      "market": "migros",
+      "category": "gida",
+      "name": "Neutrogena Yoğun Nemlendirici Kavanoz Krem 300 Ml",
+      "brand": "Neutrogena",
+      "price": 149.95,
+      "oldPrice": 199.95,
+      "imageUrl": "https://images.migrosone.com/sanalmarket/product/35300040/35300040-334d6a.jpg",
+      "sourceUrl": "https://www.migros.com.tr/neutrogena-yogun-nemlendirici-kavanoz-krem-300-ml-p-21aa2c8"
     },
     {
       "id": "migros-39030296",
@@ -8584,16 +8596,6 @@
       "price": 139.95,
       "imageUrl": "https://images.migrosone.com/sanalmarket/product/31180041/31180041-9f5389.jpg",
       "sourceUrl": "https://www.migros.com.tr/flex-eldiven-krem-m-beden-100lu-p-1dbc509"
-    },
-    {
-      "id": "migros-36210225",
-      "market": "migros",
-      "category": "giyim",
-      "name": "Frocx Kapaklı Karton Çanta Büyük Boy",
-      "brand": "Frocx",
-      "price": 89.95,
-      "imageUrl": "https://images.migrosone.com/sanalmarket/product/36210225/36210225_1-0bd0d5.jpg",
-      "sourceUrl": "https://www.migros.com.tr/frocx-kapakli-karton-canta-buyuk-boy-p-2288631"
     },
     {
       "id": "migros-51799445",
@@ -8737,14 +8739,14 @@
       "sourceUrl": "https://www.migros.com.tr/winterra-kapi-susu-24-cm-p-22a337f"
     },
     {
-      "id": "migros-37500100",
+      "id": "migros-36210360",
       "market": "migros",
-      "category": "kirtasiye_ofis",
-      "name": "Akşam Gazetesi",
-      "brand": "Akşam Gazetesi",
-      "price": 20.0,
-      "imageUrl": "https://images.migrosone.com/sanalmarket/product/37500100/37500100-58bde8.jpg",
-      "sourceUrl": "https://www.migros.com.tr/aksam-gazetesi-p-23c34c4"
+      "category": "giyim",
+      "name": "Winterra Yılbaşı Takvimlik",
+      "brand": "Winterra",
+      "price": 149.95,
+      "imageUrl": "https://images.migrosone.com/sanalmarket/product/36210360/36210360_1-86d1b0.jpg",
+      "sourceUrl": "https://www.migros.com.tr/winterra-yilbasi-takvimlik-p-22886b8"
     },
     {
       "id": "migros-37080038",
@@ -8878,17 +8880,6 @@
       "sourceUrl": "https://www.migros.com.tr/haftalik-oksijen-p-23cfe45"
     },
     {
-      "id": "migros-36258018",
-      "market": "migros",
-      "category": "kirtasiye_ofis",
-      "name": "Hot Wheels Formula 1 Yarış Premium Arabalar",
-      "brand": "Mattel",
-      "price": 487.49,
-      "oldPrice": 649.99,
-      "imageUrl": "https://images.migrosone.com/sanalmarket/product/36258018/36258018_1-3c7b2a.jpg",
-      "sourceUrl": "https://www.migros.com.tr/hot-wheels-formula-1-yaris-premium-arabalar-p-22940e2"
-    },
-    {
       "id": "migros-37551508",
       "market": "migros",
       "category": "kirtasiye_ofis",
@@ -8930,37 +8921,6 @@
       "sourceUrl": "https://www.migros.com.tr/mistique-home-kapi-izolasyon-bant-25-m-p-2a10286"
     },
     {
-      "id": "migros-36020555",
-      "market": "migros",
-      "category": "kirtasiye_ofis",
-      "name": "Mtoys Çek Bırak Döküm Araba (2929-10771)",
-      "brand": "M Toys",
-      "price": 77.97,
-      "oldPrice": 129.95,
-      "imageUrl": "https://images.migrosone.com/sanalmarket/product/36020555/36020555-2fd9e2.jpg",
-      "sourceUrl": "https://www.migros.com.tr/mtoys-cek-birak-dokum-araba-2929-10771-p-225a14b"
-    },
-    {
-      "id": "migros-37030290",
-      "market": "migros",
-      "category": "kirtasiye_ofis",
-      "name": "Pensan Triball Tükenmez Kalem Renkli 4'lü",
-      "brand": "Pensan",
-      "price": 99.95,
-      "imageUrl": "https://images.migrosone.com/sanalmarket/product/37030290/37030290-f8526a.jpg",
-      "sourceUrl": "https://www.migros.com.tr/pensan-triball-tukenmez-kalem-renkli-4lu-p-2350992"
-    },
-    {
-      "id": "migros-37990020",
-      "market": "migros",
-      "category": "kirtasiye_ofis",
-      "name": "Posta Gazetesi (Hafta İçi)",
-      "brand": "Posta Gazetesi",
-      "price": 30.0,
-      "imageUrl": "https://images.migrosone.com/sanalmarket/product/37990020/37990020-c6e325.jpg",
-      "sourceUrl": "https://www.migros.com.tr/posta-gazetesi-hafta-ici-p-243ae84"
-    },
-    {
       "id": "migros-37080479",
       "market": "migros",
       "category": "kirtasiye_ofis",
@@ -8979,16 +8939,6 @@
       "price": 199.95,
       "imageUrl": "https://images.migrosone.com/sanalmarket/product/37033984/37033984-693571.jpg",
       "sourceUrl": "https://www.migros.com.tr/pritt-keceli-kalem-12li-p-2351800"
-    },
-    {
-      "id": "migros-37111054",
-      "market": "migros",
-      "category": "kirtasiye_ofis",
-      "name": "Pritt Stick Yapıştırıcı 2x22 G + 20 G (Gold)",
-      "brand": "Pritt",
-      "price": 249.95,
-      "imageUrl": "https://images.migrosone.com/sanalmarket/product/37111054/37111054_1-bec114.jpg",
-      "sourceUrl": "https://www.migros.com.tr/pritt-stick-yapistirici-2x22-g-20-g-gold-p-236450e"
     },
     {
       "id": "migros-37034448",
@@ -9019,16 +8969,6 @@
       "price": 20.0,
       "imageUrl": "https://images.migrosone.com/sanalmarket/product/37502748/sabah-gazetesi-aa10d6.jpg",
       "sourceUrl": "https://www.migros.com.tr/sabah-gazetesi-p-23c3f1c"
-    },
-    {
-      "id": "migros-37458814",
-      "market": "migros",
-      "category": "kirtasiye_ofis",
-      "name": "Stoacı Meydan Okuma",
-      "brand": "İki A Yayıncılık",
-      "price": 290.0,
-      "imageUrl": "https://images.migrosone.com/sanalmarket/product/37458814/37458814_1-e552e7.jpg",
-      "sourceUrl": "https://www.migros.com.tr/stoaci-meydan-okuma-p-23b937e"
     },
     {
       "id": "migros-37550534",
@@ -9162,17 +9102,6 @@
       "price": 369.95,
       "imageUrl": "https://images.migrosone.com/sanalmarket/product/34251313/34251313_1-27b42e.jpg",
       "sourceUrl": "https://www.migros.com.tr/clear-men-legend-by-cr7-sampuan-600-ml-p-20aa231"
-    },
-    {
-      "id": "migros-34030206",
-      "market": "migros",
-      "category": "kisisel_bakim",
-      "name": "Colgate Plax Nane Ferahlığı Ağız Bakım Suyu 500 Ml",
-      "brand": "Colgate",
-      "price": 299.95,
-      "oldPrice": 349.95,
-      "imageUrl": "https://images.migrosone.com/sanalmarket/product/34030206/34030206-d1f036.jpg",
-      "sourceUrl": "https://www.migros.com.tr/colgate-plax-nane-ferahligi-agiz-bakim-suyu-500-ml-p-207427e"
     },
     {
       "id": "migros-29037700",
@@ -9390,16 +9319,6 @@
       "sourceUrl": "https://www.migros.com.tr/elidor-brezilya-keratin-terapisi-sampuan-2-x-400ml-p-20bfcbd"
     },
     {
-      "id": "migros-34250018",
-      "market": "migros",
-      "category": "kisisel_bakim",
-      "name": "Elidor Saç Bakım Şampuanı Güçlü ve Parlak 400 Ml",
-      "brand": "Elidor",
-      "price": 219.95,
-      "imageUrl": "https://images.migrosone.com/sanalmarket/product/34250018/34250018_1-a3ea3c.jpg",
-      "sourceUrl": "https://www.migros.com.tr/elidor-sac-bakim-sampuani-guclu-ve-parlak-400-ml-p-20a9d22"
-    },
-    {
       "id": "migros-34410267",
       "market": "migros",
       "category": "kisisel_bakim",
@@ -9480,26 +9399,6 @@
       "price": 89.95,
       "imageUrl": "https://images.migrosone.com/sanalmarket/product/29753824/29753824_1-acd379.jpg",
       "sourceUrl": "https://www.migros.com.tr/fairy-sivi-sabun-lilyum-kokulu-400-ml-p-1c601e0"
-    },
-    {
-      "id": "migros-31020509",
-      "market": "migros",
-      "category": "kisisel_bakim",
-      "name": "Familia Plus 1=3 Jumbo Dev Havlu",
-      "brand": "Familia",
-      "price": 119.95,
-      "imageUrl": "https://images.migrosone.com/sanalmarket/product/31020509/31020509_1-4ae9dc.jpg",
-      "sourceUrl": "https://www.migros.com.tr/familia-plus-13-jumbo-dev-havlu-p-1d955dd"
-    },
-    {
-      "id": "migros-31020057",
-      "market": "migros",
-      "category": "kisisel_bakim",
-      "name": "Familia Plus Natural Havlu 12'li",
-      "brand": "Familia",
-      "price": 319.95,
-      "imageUrl": "https://images.migrosone.com/sanalmarket/product/31020057/31020057-66aa50.jpg",
-      "sourceUrl": "https://www.migros.com.tr/familia-plus-natural-havlu-12li-p-1d95419"
     },
     {
       "id": "migros-31020055",
@@ -9738,6 +9637,16 @@
       "sourceUrl": "https://www.migros.com.tr/mare-ekstra-tuvalet-kagidi-32li-p-1d92d19"
     },
     {
+      "id": "migros-31032128",
+      "market": "migros",
+      "category": "kisisel_bakim",
+      "name": "Maylo Cep Mendili 10'Lu Paket",
+      "brand": "Maylo",
+      "price": 74.95,
+      "imageUrl": "https://images.migrosone.com/sanalmarket/product/31032128/31032128_1-e35087.jpg",
+      "sourceUrl": "https://www.migros.com.tr/maylo-cep-mendili-10lu-paket-p-1d98340"
+    },
+    {
       "id": "migros-31049098",
       "market": "migros",
       "category": "kisisel_bakim",
@@ -9757,6 +9666,17 @@
       "oldPrice": 79.95,
       "imageUrl": "https://images.migrosone.com/sanalmarket/product/31030149/31030149-61ca32.jpg",
       "sourceUrl": "https://www.migros.com.tr/maylo-puf-mandalina-kokulu-mendil-150li-p-1d97b85"
+    },
+    {
+      "id": "migros-31030016",
+      "market": "migros",
+      "category": "kisisel_bakim",
+      "name": "Maylo Puf Mendil 150'li",
+      "brand": "Maylo",
+      "price": 49.95,
+      "oldPrice": 79.95,
+      "imageUrl": "https://images.migrosone.com/sanalmarket/product/31030016/31030016_1-6d737d.jpg",
+      "sourceUrl": "https://www.migros.com.tr/maylo-puf-mendil-150li-p-1d97b00"
     },
     {
       "id": "migros-31031770",
@@ -9901,6 +9821,16 @@
       "sourceUrl": "https://www.migros.com.tr/minies-islak-havlu-3x72li-p-1d97b8c"
     },
     {
+      "id": "migros-31010092",
+      "market": "migros",
+      "category": "kisisel_bakim",
+      "name": "Minies Islak Tuvalet Kağıdı 60'lı",
+      "brand": "Minies",
+      "price": 74.95,
+      "imageUrl": "https://images.migrosone.com/sanalmarket/product/31010092/31010092_1-a0a823.jpg",
+      "sourceUrl": "https://www.migros.com.tr/minies-islak-tuvalet-kagidi-60li-p-1d92d2c"
+    },
+    {
       "id": "migros-34580019",
       "market": "migros",
       "category": "kisisel_bakim",
@@ -9931,6 +9861,17 @@
       "sourceUrl": "https://www.migros.com.tr/nivea-kadin-sprey-deodorant-blackwhite-invisible-clear-150-ml-p-2165932"
     },
     {
+      "id": "migros-35060406",
+      "market": "migros",
+      "category": "kisisel_bakim",
+      "name": "NIVEA MEN Erkek Roll-on Deodorant Black&White Invisible Original 72 Saat Anti-perspirant Koruma 50ml",
+      "brand": "Nivea",
+      "price": 139.95,
+      "oldPrice": 289.95,
+      "imageUrl": "https://images.migrosone.com/sanalmarket/product/35060406/35060406_1-9d2df5.jpg",
+      "sourceUrl": "https://www.migros.com.tr/nivea-men-erkek-roll-on-deodorant-blackwhite-invisible-original-72-saat-anti-perspirant-koruma-50ml-p-216fab6"
+    },
+    {
       "id": "migros-35019059",
       "market": "migros",
       "category": "kisisel_bakim",
@@ -9949,6 +9890,27 @@
       "price": 299.95,
       "imageUrl": "https://images.migrosone.com/sanalmarket/product/35013173/35013173_1-e083e6.jpg",
       "sourceUrl": "https://www.migros.com.tr/nivea-kadin-sprey-deodorant-fresh-natural-150-ml-p-2164235"
+    },
+    {
+      "id": "migros-34010434",
+      "market": "migros",
+      "category": "kisisel_bakim",
+      "name": "Oral-B 3D White Advanced Ekspres Beyazlatma Ferahlık Diş Macunu 75 Ml",
+      "brand": "Oral-B",
+      "price": 269.95,
+      "oldPrice": 449.95,
+      "imageUrl": "https://images.migrosone.com/sanalmarket/product/34010434/34010434_1-825788.jpg",
+      "sourceUrl": "https://www.migros.com.tr/oral-b-3d-white-advanced-ekspres-beyazlatma-ferahlik-dis-macunu-75-ml-p-206f542"
+    },
+    {
+      "id": "migros-34049166",
+      "market": "migros",
+      "category": "kisisel_bakim",
+      "name": "Oral-B Diş Fırçası Yedek Başlığı Cross Action 2 Adet",
+      "brand": "Oral-B",
+      "price": 879.95,
+      "imageUrl": "https://images.migrosone.com/sanalmarket/product/34049166/34049166_1-3486c5.jpg",
+      "sourceUrl": "https://www.migros.com.tr/oral-bdis-fircasi-yedek-basligi-cross-action-2-adet-p-2078c8e"
     },
     {
       "id": "migros-31110228",
@@ -9982,16 +9944,6 @@
       "sourceUrl": "https://www.migros.com.tr/orkid-platinum-gece-ekstra-plus-14lu-p-1dac1c0"
     },
     {
-      "id": "migros-31113670",
-      "market": "migros",
-      "category": "kisisel_bakim",
-      "name": "Orkid Platinum Uzun 18'li",
-      "brand": "Orkid",
-      "price": 299.95,
-      "imageUrl": "https://images.migrosone.com/sanalmarket/product/31113670/31113670_1-3ae0c6.jpg",
-      "sourceUrl": "https://www.migros.com.tr/orkid-platinum-uzun-18li-p-1dac1c6"
-    },
-    {
       "id": "migros-31113671",
       "market": "migros",
       "category": "kisisel_bakim",
@@ -10000,6 +9952,16 @@
       "price": 299.95,
       "imageUrl": "https://images.migrosone.com/sanalmarket/product/31113671/31113671_1-810f30.jpg",
       "sourceUrl": "https://www.migros.com.tr/orkid-platinum-uzun-ekstra-16li-p-1dac1c7"
+    },
+    {
+      "id": "migros-31113722",
+      "market": "migros",
+      "category": "kisisel_bakim",
+      "name": "Orkid Ultra Gece Ekstra Plus 14'lü",
+      "brand": "Orkid",
+      "price": 219.95,
+      "imageUrl": "https://images.migrosone.com/sanalmarket/product/31113722/31113722_1-89bf89.jpeg",
+      "sourceUrl": "https://www.migros.com.tr/orkid-ultra-gece-ekstra-plus-14lu-p-1dac1fa"
     },
     {
       "id": "migros-29250046",
@@ -10012,14 +9974,14 @@
       "sourceUrl": "https://www.migros.com.tr/palmolive-almond-yuz-ve-vucut-sabunu-3-x-90-g-p-1be51fe"
     },
     {
-      "id": "migros-34346374",
+      "id": "migros-29200083",
       "market": "migros",
       "category": "kisisel_bakim",
-      "name": "Pantene Saç Kremi Onarıcı Koruyucu 275 Ml",
-      "brand": "Pantene",
-      "price": 239.95,
-      "imageUrl": "https://images.migrosone.com/sanalmarket/product/34346374/34346374_1-04cbf5.jpg",
-      "sourceUrl": "https://www.migros.com.tr/pantene-sac-kremi-onarici-koruyucu-275-ml-p-20c1586"
+      "name": "Palmolive Tangerine Yüz ve Vücut Sabunu 4 x 90 G",
+      "brand": "Palmolive",
+      "price": 169.95,
+      "imageUrl": "https://images.migrosone.com/sanalmarket/product/29200083/29200083_1-a2b5b2.jpg",
+      "sourceUrl": "https://www.migros.com.tr/palmolive-tangerine-yuz-ve-vucut-sabunu-4-x-90-g-p-1bd8ed3"
     },
     {
       "id": "migros-31021000",
@@ -10030,16 +9992,6 @@
       "price": 249.95,
       "imageUrl": "https://images.migrosone.com/sanalmarket/product/31021000/31021000_1-bccbdc.jpg",
       "sourceUrl": "https://www.migros.com.tr/papia-biocare-havlu-8li-p-1d957c8"
-    },
-    {
-      "id": "migros-31020058",
-      "market": "migros",
-      "category": "kisisel_bakim",
-      "name": "Papia Biocare Kağıt Havlu 6'lı",
-      "brand": "Papia",
-      "price": 229.95,
-      "imageUrl": "https://images.migrosone.com/sanalmarket/product/31020058/31020058_1-64f0a6.jpeg",
-      "sourceUrl": "https://www.migros.com.tr/papia-biocare-kagit-havlu-6li-p-1d9541a"
     },
     {
       "id": "migros-31010075",
@@ -10060,6 +10012,16 @@
       "price": 399.95,
       "imageUrl": "https://images.migrosone.com/sanalmarket/product/31019956/31019956-e7e545.jpg",
       "sourceUrl": "https://www.migros.com.tr/papia-havlu-12li-p-1d953b4"
+    },
+    {
+      "id": "migros-31031746",
+      "market": "migros",
+      "category": "kisisel_bakim",
+      "name": "Papia Kutu Mendil 100'lü",
+      "brand": "Papia",
+      "price": 139.95,
+      "imageUrl": "https://images.migrosone.com/sanalmarket/product/31031746/31031746_1-12efb5.jpg",
+      "sourceUrl": "https://www.migros.com.tr/papia-kutu-mendil-100lu-p-1d981c2"
     },
     {
       "id": "migros-31010076",
@@ -10113,6 +10075,16 @@
       "sourceUrl": "https://www.migros.com.tr/remove-care-agda-kalemi-hassas-ciltler-4ml-p-21c7ce8"
     },
     {
+      "id": "migros-35013131",
+      "market": "migros",
+      "category": "kisisel_bakim",
+      "name": "Rexona Kadın Clinical Protection Invisible Spray Deodorant 150 Ml",
+      "brand": "Rexona",
+      "price": 429.95,
+      "imageUrl": "https://images.migrosone.com/sanalmarket/product/35013131/35013131_1-9baa18.jpg",
+      "sourceUrl": "https://www.migros.com.tr/rexona-kadin-clinical-protection-invisible-spray-deodorant-150-ml-p-216420b"
+    },
+    {
       "id": "migros-35038209",
       "market": "migros",
       "category": "kisisel_bakim",
@@ -10144,6 +10116,16 @@
       "oldPrice": 89.95,
       "imageUrl": "https://images.migrosone.com/sanalmarket/product/31031753/31031753_1-aaf3d3.jpg",
       "sourceUrl": "https://www.migros.com.tr/selpak-antibakteriyel-islak-cep-mendili-3-x-15li-p-1d981c9"
+    },
+    {
+      "id": "migros-31030107",
+      "market": "migros",
+      "category": "kisisel_bakim",
+      "name": "Selpak Cep Mendil  6'lı Paket",
+      "brand": "Selpak",
+      "price": 61.5,
+      "imageUrl": "https://images.migrosone.com/sanalmarket/product/31030107/31030107_1-204617.jpg",
+      "sourceUrl": "https://www.migros.com.tr/selpak-cep-mendil-6li-paket-p-1d97b5b"
     },
     {
       "id": "migros-31020027",
@@ -10513,14 +10495,14 @@
       "sourceUrl": "https://www.migros.com.tr/solo-ultra-organik-bambu-ozlu-havlu-12li-p-1d955cc"
     },
     {
-      "id": "migros-31020495",
+      "id": "migros-31048130",
       "market": "migros",
       "category": "kisisel_bakim",
-      "name": "Solo Ultra Organik Bambu Özlü Havlu 6'lı",
+      "name": "Solo Çek Al 3 Katlı Mendil 150'li",
       "brand": "Solo",
-      "price": 199.95,
-      "imageUrl": "https://images.migrosone.com/sanalmarket/product/31020495/31020495_1-20f05f.jpg",
-      "sourceUrl": "https://www.migros.com.tr/solo-ultra-organik-bambu-ozlu-havlu-6li-p-1d955cf"
+      "price": 89.95,
+      "imageUrl": "https://images.migrosone.com/sanalmarket/product/31048130/31048130_1-507d7d.jpg",
+      "sourceUrl": "https://www.migros.com.tr/solo-cek-al-3-katli-mendil-150li-p-1d9c1c2"
     },
     {
       "id": "migros-31604950",
@@ -10554,16 +10536,6 @@
       "oldPrice": 599.95,
       "imageUrl": "https://images.migrosone.com/sanalmarket/product/31010095/31010095_1-f5af26.jpg",
       "sourceUrl": "https://www.migros.com.tr/super-maylo-bambu-katkili-tuvalet-kagidi-40li-p-1d92d2f"
-    },
-    {
-      "id": "migros-31020504",
-      "market": "migros",
-      "category": "kisisel_bakim",
-      "name": "Süper Maylo Dev Havlu 1=3 Rulo",
-      "brand": "Maylo",
-      "price": 99.95,
-      "imageUrl": "https://images.migrosone.com/sanalmarket/product/31020504/31020504_1-5e1fea.jpg",
-      "sourceUrl": "https://www.migros.com.tr/super-maylo-dev-havlu-13-rulo-p-1d955d8"
     },
     {
       "id": "migros-31100924",
@@ -10710,6 +10682,17 @@
       "sourceUrl": "https://www.migros.com.tr/afacan-dinozorlar-buyuk-dinozor-kitabi-p-23b93fc"
     },
     {
+      "id": "migros-31200348",
+      "market": "migros",
+      "category": "mutfak",
+      "name": "Cook Airfryer Pişirme Kağıdı XXL 25'li",
+      "brand": "Cook",
+      "price": 149.95,
+      "oldPrice": 199.95,
+      "imageUrl": "https://images.migrosone.com/sanalmarket/product/31200348/31200348_1-818427.jpg",
+      "sourceUrl": "https://www.migros.com.tr/cook-airfryer-pisirme-kagidi-xxl-25li-p-1dc145c"
+    },
+    {
       "id": "migros-32096560",
       "market": "migros",
       "category": "mutfak",
@@ -10730,6 +10713,16 @@
       "oldPrice": 159.95,
       "imageUrl": "https://images.migrosone.com/sanalmarket/product/32096594/32096594_1-763aa6.jpeg",
       "sourceUrl": "https://www.migros.com.tr/cook-kesilmis-yagli-pisirme-kagidi-16li-p-1e9c152"
+    },
+    {
+      "id": "migros-32120305",
+      "market": "migros",
+      "category": "mutfak",
+      "name": "Dolphin Çöp Şiş 100'lü 25 Cm",
+      "brand": "Dolphin",
+      "price": 69.95,
+      "imageUrl": "https://images.migrosone.com/sanalmarket/product/32120305/32120305-ca9e4e.jpg",
+      "sourceUrl": "https://www.migros.com.tr/dolphin-cop-sis-100lu-25-cm-p-1ea1df1"
     },
     {
       "id": "migros-32088164",
@@ -10852,6 +10845,16 @@
       "price": 64.95,
       "imageUrl": "https://images.migrosone.com/sanalmarket/product/32096618/32096618-1eb966.jpg",
       "sourceUrl": "https://www.migros.com.tr/migros-strec-film-50-m-p-1e9c16a"
+    },
+    {
+      "id": "migros-32020553",
+      "market": "migros",
+      "category": "mutfak",
+      "name": "Papilla 2'li Sahan Seti 18-20 Cm",
+      "brand": "Papilla",
+      "price": 799.95,
+      "imageUrl": "https://images.migrosone.com/sanalmarket/product/32020553/32020553_1-4082d0.jpg",
+      "sourceUrl": "https://www.migros.com.tr/papilla-2li-sahan-seti-18-20-cm-p-1e89849"
     },
     {
       "id": "migros-32020888",
@@ -11034,6 +11037,16 @@
       "price": 54.95,
       "imageUrl": "https://images.migrosone.com/sanalmarket/product/41992654/41992654_1-0f3b14.jpg",
       "sourceUrl": "https://www.migros.com.tr/bestpet-gurme-sigir-etli-soslu-yetiskin-kedi-konservesi-85-g-p-280c1ce"
+    },
+    {
+      "id": "migros-41992653",
+      "market": "migros",
+      "category": "petshop",
+      "name": "Bestpet Gurme Tavuklu Soslu Yetişkin Kedi Konservesi 85 G",
+      "brand": "Bestpet",
+      "price": 54.95,
+      "imageUrl": "https://images.migrosone.com/sanalmarket/product/41992653/41992653_1-1d9671.jpg",
+      "sourceUrl": "https://www.migros.com.tr/bestpet-gurme-tavuklu-soslu-yetiskin-kedi-konservesi-85-g-p-280c1cd"
     },
     {
       "id": "migros-41025344",
@@ -11540,24 +11553,14 @@
       "sourceUrl": "https://www.migros.com.tr/proline-bentonit-bebek-pudrali-kedi-kumu-5-l-p-272adc5"
     },
     {
-      "id": "migros-41070012",
+      "id": "migros-41021078",
       "market": "migros",
       "category": "petshop",
-      "name": "Proline Bentonit Naturel Kedi Kumu 5 L",
-      "brand": "Proline",
-      "price": 209.95,
-      "imageUrl": "https://images.migrosone.com/sanalmarket/product/41070012/41070012-5f8d54.jpg",
-      "sourceUrl": "https://www.migros.com.tr/proline-bentonit-naturel-kedi-kumu-5-l-p-272adbc"
-    },
-    {
-      "id": "migros-41021165",
-      "market": "migros",
-      "category": "petshop",
-      "name": "Purina One Somonlu Kısırlaştırılmış Yaş Kedi Maması 85 G",
+      "name": "Purina One Senior 7 Yaş+ Tavuk Kuru Kedi Mama 750 G",
       "brand": "Purina",
-      "price": 64.5,
-      "imageUrl": "https://images.migrosone.com/sanalmarket/product/41021165/41021165_1-0c4727.jpg",
-      "sourceUrl": "https://www.migros.com.tr/purina-one-somonlu-kisirlastirilmis-yas-kedi-mamasi-85-g-p-271eeed"
+      "price": 309.95,
+      "imageUrl": "https://images.migrosone.com/sanalmarket/product/41021078/41021078_1-541190.jpg",
+      "sourceUrl": "https://www.migros.com.tr/purina-one-senior-7-yas-tavuk-kuru-kedi-mama-750-g-p-271ee96"
     },
     {
       "id": "migros-41021162",
@@ -11598,16 +11601,6 @@
       "price": 515.0,
       "imageUrl": "https://images.migrosone.com/sanalmarket/product/41021002/41021002_1-0f61cd.jpg",
       "sourceUrl": "https://www.migros.com.tr/purina-one-tavuklu-yetiskin-kuru-kedi-mama-750-g-p-271ee4a"
-    },
-    {
-      "id": "migros-41021005",
-      "market": "migros",
-      "category": "petshop",
-      "name": "Purina One Tavuklu Yetişkin Kuru Kedi Maması 1.4 Kg",
-      "brand": "Purina",
-      "price": 875.0,
-      "imageUrl": "https://images.migrosone.com/sanalmarket/product/41021005/41021005_1-4de9a3.jpg",
-      "sourceUrl": "https://www.migros.com.tr/purina-one-tavuklu-yetiskin-kuru-kedi-mamasi-14-kg-p-271ee4d"
     },
     {
       "id": "migros-41021079",
@@ -12106,16 +12099,6 @@
       "price": 169.95,
       "imageUrl": "https://images.migrosone.com/sanalmarket/product/39390277/39390277_1-bd7a44.jpg",
       "sourceUrl": "https://www.migros.com.tr/everest-smw-88-usb-beyaz-24ghz-kablosuz-mouse-p-2590c45"
-    },
-    {
-      "id": "migros-30441892",
-      "market": "migros",
-      "category": "teknoloji",
-      "name": "Finish Bulaşık Makinesi Tuzu 1500 G",
-      "brand": "Finish",
-      "price": 119.95,
-      "imageUrl": "https://images.migrosone.com/sanalmarket/product/30441892/30441892_1-edb3a1.jpg",
-      "sourceUrl": "https://www.migros.com.tr/finish-bulasik-makinesi-tuzu-1500-g-p-1d081a4"
     },
     {
       "id": "migros-30410193",
@@ -12869,6 +12852,16 @@
       "sourceUrl": "https://www.migros.com.tr/ariel-dag-esintisi-renklilere-ozel-toz-camasir-deterjani-7-kg-46-yikama-p-1cbc700"
     },
     {
+      "id": "migros-30560213",
+      "market": "migros",
+      "category": "temizlik",
+      "name": "Bingo Oksijen Çamaşır Suyu Limon Kokulu 4 L",
+      "brand": "Bingo",
+      "price": 179.0,
+      "imageUrl": "https://images.migrosone.com/sanalmarket/product/30560213/30560213_1-d2e745.jpg",
+      "sourceUrl": "https://www.migros.com.tr/bingo-oksijen-camasir-suyu-limon-kokulu-4-l-p-1d24fd5"
+    },
+    {
       "id": "migros-30589997",
       "market": "migros",
       "category": "temizlik",
@@ -12929,6 +12922,16 @@
       "sourceUrl": "https://www.migros.com.tr/cif-power-shine-sprey-banyo-icin-temizleyici-ve-kirec-cozucu-750-ml-p-1d4f3b3"
     },
     {
+      "id": "migros-30733236",
+      "market": "migros",
+      "category": "temizlik",
+      "name": "Cif Power & Shine Sprey Mutfak İçin Temizleyici ve Yağ Çözücü 750 Ml",
+      "brand": "Cif",
+      "price": 109.95,
+      "imageUrl": "https://images.migrosone.com/sanalmarket/product/30733236/30733236_1-d2d88e.jpg",
+      "sourceUrl": "https://www.migros.com.tr/cif-power-shine-sprey-mutfak-icin-temizleyici-ve-yag-cozucu-750-ml-p-1d4f3b4"
+    },
+    {
       "id": "migros-31203719",
       "market": "migros",
       "category": "temizlik",
@@ -12947,17 +12950,6 @@
       "price": 99.95,
       "imageUrl": "https://images.migrosone.com/sanalmarket/product/30719696/30719696_1-ff81e7.jpg",
       "sourceUrl": "https://www.migros.com.tr/cillit-bang-dezenfektan-mutfak-temizleyici-sprey-750-ml-p-1d4bed0"
-    },
-    {
-      "id": "migros-34021893",
-      "market": "migros",
-      "category": "temizlik",
-      "name": "Colgate Optic White Purple Diş Beyazlatıcı Serum 40 Ml",
-      "brand": "Colgate",
-      "price": 899.95,
-      "oldPrice": 1299.95,
-      "imageUrl": "https://images.migrosone.com/sanalmarket/product/34021893/34021893_1-8fc707.jpg",
-      "sourceUrl": "https://www.migros.com.tr/colgate-optic-white-purple-dis-beyazlatici-serum-40-ml-p-2072205"
     },
     {
       "id": "migros-31203740",
@@ -13056,6 +13048,16 @@
       "sourceUrl": "https://www.migros.com.tr/domestos-dual-action-kirec-karsiti-camasir-suyu-750-ml-p-1d24ffd"
     },
     {
+      "id": "migros-30560194",
+      "market": "migros",
+      "category": "temizlik",
+      "name": "Domestos Köpük Gücü Kar Beyaz Çamaşır Suyu 450 Ml",
+      "brand": "Domestos",
+      "price": 174.95,
+      "imageUrl": "https://images.migrosone.com/sanalmarket/product/30560194/30560194_1-1b88d7.jpg",
+      "sourceUrl": "https://www.migros.com.tr/domestos-kopuk-gucu-kar-beyaz-camasir-suyu-450-ml-p-1d24fc2"
+    },
+    {
       "id": "migros-30560221",
       "market": "migros",
       "category": "temizlik",
@@ -13094,6 +13096,16 @@
       "price": 100.95,
       "imageUrl": "https://images.migrosone.com/sanalmarket/product/30560511/30560511_1-ec83db.jpg",
       "sourceUrl": "https://www.migros.com.tr/domestos-yogun-kivamli-camasir-suyu-kar-beyazi-750-ml-p-1d250ff"
+    },
+    {
+      "id": "migros-30560220",
+      "market": "migros",
+      "category": "temizlik",
+      "name": "Domestos Çam Ferahlığı Çamaşır Suyu 3.240 Ml",
+      "brand": "Domestos",
+      "price": 294.95,
+      "imageUrl": "https://images.migrosone.com/sanalmarket/product/30560220/30560220_1-f51379.jpg",
+      "sourceUrl": "https://www.migros.com.tr/domestos-cam-ferahligi-camasir-suyu-3240-ml-p-1d24fdc"
     },
     {
       "id": "migros-30569659",
@@ -13214,16 +13226,6 @@
       "price": 66.95,
       "imageUrl": "https://images.migrosone.com/sanalmarket/product/30619696/30619696-a39543.jpg",
       "sourceUrl": "https://www.migros.com.tr/migros-sivi-bulasik-deterjani-limon-kokulu-750-ml-p-1d33830"
-    },
-    {
-      "id": "migros-30539698",
-      "market": "migros",
-      "category": "temizlik",
-      "name": "Migros Sıvı Deterjan Renkliler 1500 Ml",
-      "brand": "Migros",
-      "price": 119.95,
-      "imageUrl": "https://images.migrosone.com/sanalmarket/product/30539698/30539698-499780.jpg",
-      "sourceUrl": "https://www.migros.com.tr/migros-sivi-deterjan-renkliler-1500-ml-p-1d1ffb2"
     },
     {
       "id": "migros-31163618",
@@ -13367,16 +13369,6 @@
       "sourceUrl": "https://www.migros.com.tr/mroxy-supersoda-arap-sabunlu-camasir-sodasi-500-g-p-1cbc1dc"
     },
     {
-      "id": "migros-30610426",
-      "market": "migros",
-      "category": "temizlik",
-      "name": "Nazar Arap Sabunlu Bulaşık Deterjanı 725 Ml",
-      "brand": "Nazar",
-      "price": 89.95,
-      "imageUrl": "https://images.migrosone.com/sanalmarket/product/30610426/30610426_1-17bfa4.jpg",
-      "sourceUrl": "https://www.migros.com.tr/nazar-arap-sabunlu-bulasik-deterjani-725-ml-p-1d313fa"
-    },
-    {
       "id": "migros-30530497",
       "market": "migros",
       "category": "temizlik",
@@ -13461,17 +13453,6 @@
       "sourceUrl": "https://www.migros.com.tr/omo-express-fresh-ultra-beyaz-sivi-camasir-deterjani-840-ml-p-1c9c952"
     },
     {
-      "id": "migros-31163483",
-      "market": "migros",
-      "category": "temizlik",
-      "name": "Parex Mikrofiber  Temizlik Bezi 3'lü",
-      "brand": "Parex",
-      "price": 149.95,
-      "oldPrice": 229.95,
-      "imageUrl": "https://images.migrosone.com/sanalmarket/product/31163483/31163483_1-bdf18f.jpg",
-      "sourceUrl": "https://www.migros.com.tr/parex-mikrofiber-temizlik-bezi-3lu-p-1db845b"
-    },
-    {
       "id": "migros-31163492",
       "market": "migros",
       "category": "temizlik",
@@ -13503,16 +13484,6 @@
       "sourceUrl": "https://www.migros.com.tr/peros-sivi-bakim-camasir-deterjani-siyahlar-4-l-p-1d1da27"
     },
     {
-      "id": "migros-30530038",
-      "market": "migros",
-      "category": "temizlik",
-      "name": "Persil Power Jel Color 26 Yıkama 1.69 L",
-      "brand": "Persil",
-      "price": 749.95,
-      "imageUrl": "https://images.migrosone.com/sanalmarket/product/30530038/30530038-1feaca.jpg",
-      "sourceUrl": "https://www.migros.com.tr/persil-power-jel-color-26-yikama-169-l-p-1d1d9f6"
-    },
-    {
       "id": "migros-30530460",
       "market": "migros",
       "category": "temizlik",
@@ -13521,16 +13492,6 @@
       "price": 199.95,
       "imageUrl": "https://images.migrosone.com/sanalmarket/product/30530460/30530460_1-7ed276.jpg",
       "sourceUrl": "https://www.migros.com.tr/perwoll-hizli-yikama-sivi-bakim-deterjani-297-l-p-1d1db9c"
-    },
-    {
-      "id": "migros-46026948",
-      "market": "migros",
-      "category": "temizlik",
-      "name": "Porçöz Jel Lavabo Açıcı 1 L",
-      "brand": "Porçöz",
-      "price": 99.95,
-      "imageUrl": "https://images.migrosone.com/sanalmarket/product/46026948/46026948_1-130f95.jpg",
-      "sourceUrl": "https://www.migros.com.tr/porcoz-jel-lavabo-acici-1-l-p-2be50c4"
     },
     {
       "id": "migros-30611212",
@@ -13707,14 +13668,6 @@
       "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/8e732376-a6ad-4d9c-8e60-2217bb7f13f8.png"
     },
     {
-      "id": "sok-23101.1",
-      "market": "sok",
-      "category": "bebek_cocuk",
-      "name": "Ahşap Blok Denge Oyunu 54 Parça",
-      "price": 250.0,
-      "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/37d576f5-dca4-43d4-9e65-d86ab73b9506.png"
-    },
-    {
       "id": "sok-5158.1",
       "market": "sok",
       "category": "bebek_cocuk",
@@ -13755,6 +13708,22 @@
       "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/143e55fe-09b3-4e22-b12e-b023c7a00b11.png"
     },
     {
+      "id": "sok-899169.1",
+      "market": "sok",
+      "category": "bebek_cocuk",
+      "name": "Baby Alive Emzikli Bebek",
+      "price": 399.0,
+      "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/933f4ac4-08f9-4cce-abaa-03fb77c31e69.jpg"
+    },
+    {
+      "id": "sok-900087.1",
+      "market": "sok",
+      "category": "bebek_cocuk",
+      "name": "Barbie 65. Yıl Özel Bebek",
+      "price": 499.0,
+      "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/fb3ca935-91fe-425c-b58c-51e8249a4bd3.jpg"
+    },
+    {
       "id": "sok-810318.1",
       "market": "sok",
       "category": "bebek_cocuk",
@@ -13785,6 +13754,14 @@
       "name": "Barbie Wellness",
       "price": 899.0,
       "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/bbf124af-baf9-4e2f-b8ff-e79c7e134469.jpg"
+    },
+    {
+      "id": "sok-901006.1",
+      "market": "sok",
+      "category": "bebek_cocuk",
+      "name": "Barbıe Malibu Bebek",
+      "price": 499.0,
+      "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/4328b1e0-9f28-4cc4-bac3-faeb91d90a5c.jpg"
     },
     {
       "id": "sok-24693.1",
@@ -13891,14 +13868,6 @@
       "price": 399.0,
       "oldPrice": 490.0,
       "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/a8b7ee4c-ac76-4491-b0f0-b0efbabbeb25.jpg"
-    },
-    {
-      "id": "sok-8685.1",
-      "market": "sok",
-      "category": "bebek_cocuk",
-      "name": "Bebeland Bebek Bakım Örtüsü 10 Adet",
-      "price": 99.0,
-      "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/4b434838-95e6-4b3e-9c6e-a41ab23b1575.jpg"
     },
     {
       "id": "sok-267696.1",
@@ -14046,6 +14015,14 @@
       "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/e3c46d5f-9bf1-4b24-b1e9-a2abbad9b195.jpg"
     },
     {
+      "id": "sok-889170.1",
+      "market": "sok",
+      "category": "bebek_cocuk",
+      "name": "Faber Castell Oyun Hamuru 10*56 G",
+      "price": 250.0,
+      "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/54c0a7f4-d9ed-4ebe-9ffb-b95e0b7e06d7.jpg"
+    },
+    {
       "id": "sok-832201.1",
       "market": "sok",
       "category": "bebek_cocuk",
@@ -14167,14 +14144,6 @@
       "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/df919900-43a2-4994-8904-4ebaca59750a.jpg"
     },
     {
-      "id": "sok-145037.1",
-      "market": "sok",
-      "category": "bebek_cocuk",
-      "name": "Gokidy Rc Araba Spray Fonksiyonlu",
-      "price": 799.0,
-      "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/081cfd6b-ba1c-4f1f-9924-ca35aa29fe88.jpg"
-    },
-    {
       "id": "sok-497557.1",
       "market": "sok",
       "category": "bebek_cocuk",
@@ -14215,14 +14184,6 @@
       "name": "Gokidy Tiny Thunder Uzaktan Kumandalı Araba",
       "price": 499.0,
       "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/6186fffc-59d3-471a-8bf9-6ab51efa4890.jpg"
-    },
-    {
-      "id": "sok-131208.1",
-      "market": "sok",
-      "category": "bebek_cocuk",
-      "name": "Gokidy Zeka Küpü",
-      "price": 100.0,
-      "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/d604a7a7-e464-4e85-98ff-a5c877e38413.png"
     },
     {
       "id": "sok-861467.1",
@@ -14480,22 +14441,6 @@
       "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/d854318a-8b3c-45c9-ac15-1f708940e05f.png"
     },
     {
-      "id": "sok-13795.1",
-      "market": "sok",
-      "category": "bebek_cocuk",
-      "name": "Hot Wheels 2'li Araba",
-      "price": 250.0,
-      "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/095483e9-df55-4269-bfef-e6c2c0b154c8.png"
-    },
-    {
-      "id": "sok-3367.1",
-      "market": "sok",
-      "category": "bebek_cocuk",
-      "name": "Hot Wheels Beşli Araba Seti",
-      "price": 599.0,
-      "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/bd882a63-f565-48f0-8dbe-f1c1f9e60e33.png"
-    },
-    {
       "id": "sok-893372.1",
       "market": "sok",
       "category": "bebek_cocuk",
@@ -14504,20 +14449,20 @@
       "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/ff5823ad-2c9d-46b7-9177-43f621b1d31e.jpg"
     },
     {
-      "id": "sok-1514.1",
+      "id": "sok-900088.1",
       "market": "sok",
       "category": "bebek_cocuk",
-      "name": "Hot Wheels Taşıyıcı Şehir Seti",
-      "price": 499.0,
-      "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/496e795e-ec2f-48f2-bdd0-e71c9f5ac775.png"
+      "name": "Hot Wheels Monstertruck Neon Arabalar",
+      "price": 350.0,
+      "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/ab8ea377-f58c-45bf-80ea-7a8ec293be12.jpg"
     },
     {
-      "id": "sok-8371.1",
+      "id": "sok-900086.1",
       "market": "sok",
       "category": "bebek_cocuk",
-      "name": "Hot Wheels Tekli Araba",
-      "price": 129.0,
-      "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/04eecfdd-22bf-431e-b93b-5d6d279f1548.png"
+      "name": "Hot Wheels Silver Serisi Legends 6'lı Metal Araba",
+      "price": 799.0,
+      "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/d27fd273-a495-4689-97f5-6a2be7d6f005.jpg"
     },
     {
       "id": "sok-586641.1",
@@ -14526,14 +14471,6 @@
       "name": "Hot Wheels Özel Tasarım Temalı Arabalar",
       "price": 299.0,
       "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/7e7268b3-59be-4283-96e6-33686ae7bffe.jpg"
-    },
-    {
-      "id": "sok-15642.1",
-      "market": "sok",
-      "category": "bebek_cocuk",
-      "name": "Hot Wheels Üçlü Arabalar",
-      "price": 375.0,
-      "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/b3211468-b9ec-43eb-8c77-050f087fc53b.png"
     },
     {
       "id": "sok-870041.1",
@@ -14624,14 +14561,6 @@
       "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/f805f7db-e938-483a-afea-755591268e81.png"
     },
     {
-      "id": "sok-18397.1",
-      "market": "sok",
-      "category": "bebek_cocuk",
-      "name": "Matchbox Tekli Araba",
-      "price": 129.0,
-      "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/e8076fb6-21f2-4063-b61d-c182906eb9ff.png"
-    },
-    {
       "id": "sok-736072.1",
       "market": "sok",
       "category": "bebek_cocuk",
@@ -14705,6 +14634,14 @@
       "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/38031aaa-7e3b-439a-9a7d-1d85ed3cef2b.jpg"
     },
     {
+      "id": "sok-900090.1",
+      "market": "sok",
+      "category": "bebek_cocuk",
+      "name": "Ooshies Harry Potter Sürpriz Figür Cdu27-24254",
+      "price": 199.0,
+      "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/6a0dd185-8fa7-4930-86b7-75db56e05677.jpg"
+    },
+    {
       "id": "sok-893272.1",
       "market": "sok",
       "category": "bebek_cocuk",
@@ -14719,6 +14656,14 @@
       "name": "Pilsan Power İtfaiye Kamyon",
       "price": 499.0,
       "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/a1a0ef64-fd50-4ad3-ad5d-847b075ec205.jpg"
+    },
+    {
+      "id": "sok-900084.1",
+      "market": "sok",
+      "category": "bebek_cocuk",
+      "name": "Pilsan Power İş Kamyonu",
+      "price": 499.0,
+      "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/15f4df85-2ea6-4444-9436-5df1edae8a27.jpg"
     },
     {
       "id": "sok-893371.1",
@@ -14839,6 +14784,14 @@
       "name": "Süper Dedektif Kutu Oyunu",
       "price": 175.0,
       "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/673dc7d5-d011-4da7-84fc-900fa8c22f2a.jpg"
+    },
+    {
+      "id": "sok-850106.1",
+      "market": "sok",
+      "category": "bebek_cocuk",
+      "name": "Toysup Manyetik Blok 48 Parça",
+      "price": 1590.0,
+      "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/c73a9833-cf76-4453-bcbb-497562cbed18.jpg"
     },
     {
       "id": "sok-861461.1",
@@ -14999,6 +14952,14 @@
       "name": "Dinarsu Post",
       "price": 650.0,
       "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/7e95e5ba-4745-4764-b9e5-a1d10c41c9fe.jpg"
+    },
+    {
+      "id": "sok-893275.1",
+      "market": "sok",
+      "category": "ev_yasam",
+      "name": "Dinarsu Çift Kişilik Sherpa Çift Taraf Battaniye",
+      "price": 1999.0,
+      "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/68a10dd2-1aaf-4cd9-944b-b3bd31ac4f68.jpg"
     },
     {
       "id": "sok-813216.1",
@@ -15229,6 +15190,14 @@
       "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/dbbceacf-3f1f-40dd-a8bf-146ea7769f61.jpg"
     },
     {
+      "id": "sok-894410.1",
+      "market": "sok",
+      "category": "ev_yasam",
+      "name": "Sleepy Multidry Kumaş Kuru El&Yüz Havlusu 80'li",
+      "price": 99.0,
+      "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/a3707746-c987-4227-9b5b-522114f3e5d3.jpg"
+    },
+    {
       "id": "sok-479236.1",
       "market": "sok",
       "category": "ev_yasam",
@@ -15291,14 +15260,6 @@
       "name": "Süper Maylo Dev Rulo 3 Katlı",
       "price": 99.0,
       "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/be03fbc2-b06a-4bb7-8b07-7c1b7fc265b3.jpg"
-    },
-    {
-      "id": "sok-882313.1",
-      "market": "sok",
-      "category": "ev_yasam",
-      "name": "Tonilato Mango Dekoratif Tabak 15 Cm",
-      "price": 225.0,
-      "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/adceafc7-665e-401c-98d1-61a2592dc23f.jpg"
     },
     {
       "id": "sok-742652.1",
@@ -15533,14 +15494,6 @@
       "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/6980fbc1-2f65-4fc1-9287-5adfbada75a1.jpg"
     },
     {
-      "id": "sok-865290.1",
-      "market": "sok",
-      "category": "giyim",
-      "name": "Koza Kadın Kaşkorse Pijama Takımı Aplikeli S-m",
-      "price": 799.0,
-      "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/172be396-d09f-4f82-ade4-2d7185682974.jpg"
-    },
-    {
       "id": "sok-739771.1",
       "market": "sok",
       "category": "giyim",
@@ -15577,12 +15530,20 @@
       "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/d582ba18-8795-4149-838b-baa6e09c396f.jpg"
     },
     {
-      "id": "sok-882323.1",
+      "id": "sok-894278.1",
       "market": "sok",
       "category": "giyim",
-      "name": "Koza Kadın Pijama Takımı Fırfırlı S-m",
-      "price": 699.0,
-      "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/5d6e72f7-da3c-4f87-9aea-2896eaf6a663.jpg"
+      "name": "Koza Kadın Pijama Takımı Kaşkorse L-xl",
+      "price": 799.0,
+      "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/8ff01e4a-1846-45ac-8fa9-3181c27c2b6d.jpg"
+    },
+    {
+      "id": "sok-894279.1",
+      "market": "sok",
+      "category": "giyim",
+      "name": "Koza Kadın Pijama Takımı Kaşkorse S-m",
+      "price": 799.0,
+      "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/dbf038b8-6b03-4045-8ecb-b4d4fe829898.jpg"
     },
     {
       "id": "sok-758501.1",
@@ -16675,6 +16636,14 @@
       "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/12f04fc5-ba9f-494a-89a4-8c23bda8999d.jpg"
     },
     {
+      "id": "sok-862392.1",
+      "market": "sok",
+      "category": "mutfak",
+      "name": "Cambu Üzüm Bardak Seti 3'lü",
+      "price": 199.0,
+      "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/4982e29f-420d-4c90-9546-3e86c57392c3.jpg"
+    },
+    {
       "id": "sok-882316.1",
       "market": "sok",
       "category": "mutfak",
@@ -16691,20 +16660,20 @@
       "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/6f48ce77-27e7-4cfd-8d3f-41084fa7270e.jpg"
     },
     {
+      "id": "sok-887184.1",
+      "market": "sok",
+      "category": "mutfak",
+      "name": "Chef House İç İçe 3'lü Kupa Seti",
+      "price": 375.0,
+      "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/1603295c-8568-43a9-8df2-d396b850821b.jpg"
+    },
+    {
       "id": "sok-567081.1",
       "market": "sok",
       "category": "mutfak",
       "name": "Dora Bardak 350 Ml",
       "price": 19.95,
       "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/6771d3ab-89df-447a-9052-59486061188b.jpg"
-    },
-    {
-      "id": "sok-565237.1",
-      "market": "sok",
-      "category": "mutfak",
-      "name": "Dora Kayık Tabak",
-      "price": 19.95,
-      "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/31e52ab7-6660-4894-9795-30550e1b04b4.jpg"
     },
     {
       "id": "sok-858427.1",
@@ -16721,14 +16690,6 @@
       "name": "Lüsterli Borosilikat Bardak",
       "price": 175.0,
       "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/930e29a2-c7f5-4c25-baad-cebe30ab0218.jpg"
-    },
-    {
-      "id": "sok-696640.1",
-      "market": "sok",
-      "category": "mutfak",
-      "name": "Odi Design Dökülmez Tabak",
-      "price": 129.0,
-      "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/1dd4df12-2104-4ed5-bcb0-4e57ec18ca51.jpg"
     },
     {
       "id": "sok-4206.1",
@@ -16795,12 +16756,12 @@
       "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/d097b2a5-0627-4e64-bc8f-e1cfab19e94f.jpg"
     },
     {
-      "id": "sok-798349.1",
+      "id": "sok-843150.1",
       "market": "sok",
       "category": "mutfak",
-      "name": "Paşabahçe Maxı Patisserie Ayaklı Servis Tabağı",
-      "price": 699.0,
-      "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/60c397fa-da38-4758-ae4b-b6b911326040.jpg"
+      "name": "Paşabahçe Heybeli Çay Bardağı 6'lı 170 Cc",
+      "price": 250.0,
+      "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/bd4c579c-8b45-4f20-baf5-f723766253f2.jpg"
     },
     {
       "id": "sok-510769.1",
@@ -16939,14 +16900,6 @@
       "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/3a057b3d-c6ed-4353-acc5-2c7f36ddc802.jpg"
     },
     {
-      "id": "sok-879534.1",
-      "market": "sok",
-      "category": "mutfak",
-      "name": "Tonilato Seramik Yılbaşı İgürlü Sunum Tabağı 18 Cm",
-      "price": 450.0,
-      "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/38b791db-9837-4694-a45c-8c0ba297e0cf.jpg"
-    },
-    {
       "id": "sok-878619.1",
       "market": "sok",
       "category": "mutfak",
@@ -16955,12 +16908,20 @@
       "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/b17402b0-f63c-4a01-9817-2f676b1b57cf.jpg"
     },
     {
-      "id": "sok-774610.1",
+      "id": "sok-888114.1",
       "market": "sok",
       "category": "mutfak",
-      "name": "Vav Karton Tabak 20'li",
-      "price": 34.95,
-      "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/38d01556-bfd4-44a7-a753-a50ce77d739a.png"
+      "name": "Tulu Porselen Defne Çerezlik 11 Cm 3 Parça",
+      "price": 225.0,
+      "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/0868223f-320a-40b2-9547-8ea87206e1f9.jpg"
+    },
+    {
+      "id": "sok-888237.1",
+      "market": "sok",
+      "category": "mutfak",
+      "name": "Tulu Porselen Kahve Fincan Takımı 90 Cc 4 Parça",
+      "price": 299.0,
+      "imageUrl": "https://images.ceptesok.com/product-assets/sub-folder/44bdb601-8b45-44ab-a2e0-58154c37eecb.jpg"
     },
     {
       "id": "sok-873729.1",
